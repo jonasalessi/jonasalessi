@@ -20,6 +20,7 @@
 [![abntex2-unoesc](./images/abntex2-unoesc.svg)](https://github.com/jonasalessi/abntex2-unoesc)
 [![EclIRC](./images/EclIRC.svg)](https://github.com/jonasalessi/EclIRC)
 [![cdd](./images/cdd-cli.svg)](https://github.com/jonasalessi/cdd-lint)
+[![cdd vscode](./images/cdd-lint-vs-code.svg)](https://github.com/jonasalessi/cdd-lint-vs-code)
 
 
 ## Kotlin
