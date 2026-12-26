@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="180" viewBox="0 0 400 180" role="img" aria-labelledby="cardTitle cardDesc">
   <title id="cardTitle">cdd-lint-vs-code</title>
-  <desc id="cardDesc">No description provided., written in TypeScript, 0 stars, 0 forks</desc>
+  <desc id="cardDesc">VS Code extension that shows the ICP scores of cdd-lint as CodeLens and reports ICP violations as diagnostics., written in TypeScript, 1 stars, 0 forks</desc>
   <style>
     .title { font-family: 'Courier New', Courier, monospace; font-size: 18px; font-weight: bold; fill: #24292f; }
     .stat { font-family: 'Courier New', Courier, monospace; font-size: 14px; fill: #24292f; font-weight: bold; }
@@ -23,9 +23,9 @@
 
   <text x="60" y="38" class="title fade-in">cdd-lint-vs-code</text>
 
-  <text x="35" y="65" class="fade-in" style="animation-delay: 0.10s" font-family="'Courier New', Courier, monospace" font-size="14" fill="#24292f">No description provided.</text>
-  <text x="35" y="87" class="fade-in" style="animation-delay: 0.20s" font-family="'Courier New', Courier, monospace" font-size="14" fill="#24292f"></text>
-  <text x="35" y="109" class="fade-in" style="animation-delay: 0.30s" font-family="'Courier New', Courier, monospace" font-size="14" fill="#24292f"></text>
+  <text x="35" y="65" class="fade-in" style="animation-delay: 0.10s" font-family="'Courier New', Courier, monospace" font-size="14" fill="#24292f">VS Code extension that shows the ICP</text>
+  <text x="35" y="87" class="fade-in" style="animation-delay: 0.20s" font-family="'Courier New', Courier, monospace" font-size="14" fill="#24292f">scores of cdd-lint as CodeLens and</text>
+  <text x="35" y="109" class="fade-in" style="animation-delay: 0.30s" font-family="'Courier New', Courier, monospace" font-size="14" fill="#24292f">reports ICP violations as diagnostics.</text>
 
   <g transform="translate(35, 140)">
     <g class="scale-in" style="animation-delay: 0.20s">
@@ -35,7 +35,7 @@
     <g transform="translate(110, -2)">
       <g class="scale-in" style="animation-delay: 0.30s">
         <svg class="icon" viewBox="0 0 16 16" width="16" height="16"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"></path></svg>
-        <text x="22" y="12" class="stat">0</text>
+        <text x="22" y="12" class="stat">1</text>
       </g>
     </g>
     <g transform="translate(200, -2)">
